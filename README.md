@@ -1,16 +1,13 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**jafersathikbwin/jafersathikbwin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Profile Views](https://komarev.com/ghpvc/?username=jafersathikbwin&label=Profile+Views&color=blue&style=flat-square)
 
-Here are some ideas to get you started:
+# Hi, I'm Jafer Sathik B 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### UNDERSTAND → DESIGN → BUILD → TEST → DEPLOY
+
+I enjoy solving real problems with software, data and AI.<br>
+My projects span application development, test automation, data science and AI,<br>
+with a focus on clear design, reliable testing and honest documentation.
+
+</div>

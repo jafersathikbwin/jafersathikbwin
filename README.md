@@ -23,7 +23,7 @@ with a focus on clear design, reliable testing and honest documentation.
 | [Durable Agent Workflow Engine](https://github.com/jafersathikbwin/durable-agent-workflow-engine) | Resumable AI-agent workflows with human approval | TypeScript, PostgreSQL |
 | [Demand Forecasting Copilot](https://github.com/jafersathikbwin/agentic-demand-forecasting-copilot) | Retail forecasting with a tool-calling agent | Python, LightGBM, FastAPI |
 | [AegisRAG](https://github.com/jafersathikbwin/aegis-rag) | Local document Q&A with PII redaction | Python, FastAPI |
-| [Forge Inventory](https://github.com/jafersathikbwin/forge-inventory) | Order and inventory system for a client, with bill-of-materials stock deduction | PHP, Laravel |
+| [Forge Inventory](https://github.com/jafersathikbwin/forge-inventory) | Order and inventory system for a client, with bill-of-materials stock deduction | PHP, Laravel, MySQL |
 | [Yutira Event Platform](https://github.com/jafersathikbwin/yutira-event-platform) | Symposium registration and event management | Next.js, MongoDB |
 | [Autonomous QA Platform](https://github.com/jafersathikbwin/autonomous-qa-platform) | Test automation with AI-assisted tooling | Python, Selenium, Playwright |
 | [Sentinel AI Gateway](https://github.com/jafersathikbwin/sentinel-ai-gateway) | Screens AI-agent actions against threat signatures | Python, FastAPI, SQLite |

@@ -6,7 +6,7 @@
 
 ### UNDERSTAND → DESIGN → BUILD → TEST → DEPLOY
 
-[**Portfolio**](https://jafersathikbwin.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/jafersathikbwin)
+[Email](mailto:jafersathikbwin@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jafersathikbwin) · [Portfolio](https://jafersathikbwin.github.io/portfolio/)
 
 I enjoy solving real problems with software, data and AI.<br>
 My projects span application development, test automation, data science and AI,<br>
